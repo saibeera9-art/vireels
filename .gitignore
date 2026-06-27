@@ -47,3 +47,31 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Environment & secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+google-client-secret*.json
+*client_secret*.json
+*service-account*.json
+*credentials*.json
+clerk-secret*
+*secret-key*
+*api-key*
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Temporary / build artifacts
+*.tmp
+*.temp
+.temp/
+build/
+
